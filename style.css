@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     /* Добавлено для лучшего управления размерами 
+    border: 1px green solid;*/
+    
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+     font-family: 'Poppins', sans-serif; /* Изменено на Poppins */
+}
+
+a:link {color:#a7b068;} /* непосещённая ссылка */  
+a:visited {color:#41414153;} /* посещённая ссылка */  
+a:hover {color:#ffe100;} /* ссылка при наведении на неё мышкой */   
+
+.main {
+    position: relative;
+    height: 100vh; /* Высота контейнера на весь экран */
+    display: flex;
+    justify-content: center; /* Центрирование содержимого */
+    flex-direction: column; /* Вертикальное расположение */
+}
+
+.navig {
+    padding-top: 20px;
+    padding-left: 5%; /* Изменено для адаптивности */
+    padding-right: 5%; /* Изменено для адаптивности */
+    display: flex;
+    justify-content: space-between; /* Разделяет логотип и кнопку */
+    align-items: center; /* Центрирует элементы по вертикали */
+    position: absolute; /* Позиционирование навигации */
+    top: 0; 
+    left: 0; /* Прикрепляем навигацию к левому краю */
+    right: 0; /* Прикрепляем навигацию к правому краю */
+    z-index: 2; /* Установка навигации выше фона */
+}
+
+.logo {
+    color: white; /* Цвет логотипа */
+    font-size: 2rem; /* Используйте относительные единицы */
+    font-weight: 900;
+}
+
+.bat-nav {
+    width: 40px;
+    height: 40px;
+    background: #F5F6F7;
+    border-radius: 20px;
+    border: none;
+    color: rgb(0, 0, 0); /* Цвет кнопки */
+    font-size: 24px; /* Размер шрифта кнопки */
+    cursor: pointer; /* Указатель при наведении */
+}
+
+.drop{
+    display: flex;
+    justify-content: flex-end;
+
+}
+
+.Da {
+    display: none;
+}
+
+    .drop:hover .Da {
+    
+    display: block;
+    margin-top: 2.5%;
+    position: absolute;
+    background-color: rgba(80, 88, 59, 1);
+    padding: 10px; 
+    border: 1px solid #dddddd00; 
+    border-radius: 5%;
+    z-index: 100; 
+}
+
+nav ul{
+    list-style: none;
+}
+
+.fist-content {
+    padding: 0 5%; /* Изменено для адаптивности */
+    position: relative;
+    z-index: 2;
+    color: white;
+    width: 60%;
+}
+
+h1{
+    font-size: 3rem;
+    font-weight: 900;
+    padding: 30px 0;
+}
+
+.the{ 
+    padding-bottom: 40px;
+}
+
+.background-image {
+    transform: matrix(-1, 0, 0, 1, 0, 0);
+    position: absolute;
+    width: 100%; /* Изменено для адаптивности */
+    height: 100%; /* Изменено для адаптивности */
+    object-fit: cover; /* Заполнение контейнера изображением */
+    z-index: 1; /* Установка фона ниже текста */
+}
+
+.second-content{
+    padding: 10% 5%;
+}
+
+.second-content h2{
+    padding-bottom: 5%;
+    font-size: 2.5rem;
+    font-weight: 900;
+    width: 60%;
+}
+
+.second-content h3{
+    padding-bottom: 15px;
+    font-size: 2rem;
+}
+
+.second-content p{
+    padding-bottom: 15px;
+    font-size: 1rem;
+}
+
+.card{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px; /* Добавлено расстояние между картами */
+}
+
+.card section{
+    flex: 1 1 200px; /* Элементы будут занимать равное пространство */
+    min-width: 200px; /* Минимальная ширина для адаптивности */
+    width: 80%;
+}
+
+.third-content{
+    margin-top: -65px; /* Отрицательный отступ для перекрытия второго контейнера */
+    margin-bottom: -65px;
+    width: 80%;
+    background-color: rgba(250, 250, 250, 1);
+    padding: 2.5% 5%; /* Добавьте отступы для внутреннего содержимого */
+    position: relative; /* Убедитесь, что элемент имеет относительное позиционирование */
+    z-index: 3; /* Установите z-index выше, чем у других элементов */
+    box-shadow: 50px 130px 100px 0px rgba(0, 0, 0, 0.1459);
+}
+
+.third-content h2{
+    font-size: 2rem;
+    font-weight: 900;
+}
+
+.hed{
+    padding: 5%;
+    padding-bottom: 10px;
+    line-height: 2;/*межстрочный интервал */
+    background-color: rgba(79, 85, 61, 1);
+    box-shadow: inset;
+    padding-top: 100px;
+    color: #F5F6F7;
+    z-index: 2;
+
+}
+
+.hed {
+    padding: 10% 5% 2% 5%;
+    line-height: 2; /* межстрочный интервал */
+    background-color: rgba(80, 88, 59, 1); /* Полупрозрачный цвет фона */
+    color: #F5F6F7;
+    z-index: 2;
+    background-image: url('img/bg.png'); /* Установите фоновое изображение */
+    background-size: cover; /* Заполнение контейнера изображением */
+    background-position: center; /* Центрирование фонового изображения */
+    position: relative; /* Убедитесь, что элемент имеет относительное позиционирование */
+}
+.s1, .s2, footer {
+    position: relative; /* Убедитесь, что текст находится выше фона */
+    z-index: 3; /* Установите z-index выше, чем у фона */
+}
+
+.vertical{
+background-color: rgba(93, 101, 68, 1);
+    border: none;
+    width: 2px;
+    height: auto;
+    margin: 0 20px;
+}
+
+.s1{
+    display: flex;
+    gap: 200px; /* Добавлено расстояние между картами */
+    margin-bottom: 40px;
+}
+
+.s1 ul{
+    list-style-type:none;
+}
+
+.s2{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px; /* Добавлено расстояние между списками и картами */
+    margin-bottom: 40px;
+}
+
+.s2-1{
+    display: flex;
+    width: 60%;
+    justify-content: space-between;
+}
+
+.s2-1 ul{
+    list-style-type:none;
+}
+
+.s2-1 li{
+    color: rgba(182, 193, 151, 1);
+}
+
+.line{
+    border: none;
+    background-color: rgba(93, 101, 68, 1);
+    width: auto;
+    height: 2px;
+    margin: 0 20px;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; /* Позволяет элементам переноситься на новую строку */
+    padding: 20px 5px;
+}
+
+.logo2{
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+
+@media (max-width: 768px) {
+    .second-content h2{
+        width: 100%;
+    }
+    .hed{
+        padding: 15% 2% 2% 2%;
+    }
+    .fist-content {
+    width: 80%;
+    }
+    .fist-content, .second-content, .third-content{
+        padding: 2%; /* Уменьшение отступов на мобильных устройствах */
+    }
+    .card {
+        flex-direction: column; /* Вертикальное расположение карт */
+    }
+    .s2 {
+        flex-direction: column; /* Вертикальное расположение списков */
+    }
+    .s2-1 {
+        width: 100%; /* Полная ширина для списков */
+    }
+}
